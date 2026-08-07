@@ -1,0 +1,3 @@
+#!/bin/sh
+echo 'This is a placeholder for the compiled Mobidesk AppImage for Linux ARM64.'
+
